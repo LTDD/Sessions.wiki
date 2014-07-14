@@ -1,3 +1,5 @@
+![LT駆動開発 ロゴ](https://raw.githubusercontent.com/LTDD/Logo/master/logo_lt1.png)
+
 # LT 駆動開発
 
 * [Doorkeeper コミュニティページ](http://ltdd.doorkeeper.jp/)
@@ -9,4 +11,6 @@
 * [[LT駆動開発04]] - 20140607
 * [[LT駆動開発05]] - 20140705
 * [[LT駆動開発06]] - 20140802
-* [[すごい合同勉強会]] - 日時はよ(2014/11/01で決定？)
+* [[すごい合同勉強会]] -20141101
+
+![LT駆動開発 ロゴ](https://raw.githubusercontent.com/LTDD/Logo/master/logo_lt2.png)
