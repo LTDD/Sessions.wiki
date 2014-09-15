@@ -17,3 +17,5 @@
 3. majosystems - ジョーク駆動
 1. k2works
 1. tsuda_ahr
+1. kwgch
+1. nyoho
