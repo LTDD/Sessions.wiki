@@ -14,8 +14,9 @@
 # セッション
 
 56. [eiel](http://eiel.info/) - LT駆動開発とは
+1. [Nyoho](http://nyoho.jp) - 原典にあたったら英語も勉強できた話 〜 Git編 〜
 3. majosystems - ジョーク駆動
-1. k2works
-1. tsuda_ahr
-1. kwgch
-1. nyoho
+1. k2works - ソフトウェア開発で最も影響を受けた本
+1. tsuda_ahr - 全角チルダ問題
+1. kwgch - ひどいサービスのつくりかた
+56. [eiel](http://eiel.info/) - すごいHiroshimaの本のここがヒドい
