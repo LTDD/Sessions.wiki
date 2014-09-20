@@ -18,5 +18,5 @@
 3. majosystems - ジョーク駆動
 1. k2works - ソフトウェア開発で最も影響を受けた本
 1. tsuda_ahr - 全角チルダ問題
-1. kwgch - ひどいサービスのつくりかた
+1. kwgch - [ひどいサービスのつくりかた](http://www.slideshare.net/ducky19999/osch2014)
 56. [eiel](http://eiel.info/) - すごいHiroshimaの本のここがヒドい
