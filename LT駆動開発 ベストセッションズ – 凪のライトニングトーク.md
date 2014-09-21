@@ -13,10 +13,10 @@
 
 # セッション
 
-56. [eiel](http://eiel.info/) - LT駆動開発とは
-1. [Nyoho](http://nyoho.jp) - 原典にあたったら英語も勉強できた話 〜 Git編 〜
+56. [eiel](http://eiel.info/) - LT駆動開発とは(再) - [スライド](https://speakerdeck.com/eiel/ltqu-dong-kai-fa-zai)
+1. [Nyoho](http://nyoho.jp) - 原典にあたったら英語も勉強できた話 〜 Git編 〜 - [スライド](http://www.slideshare.net/YukinoriKitadai/osc-2014-hiroshima-reading-original-git-and-english)
 3. majosystems - ジョーク駆動
 1. k2works - ソフトウェア開発で最も影響を受けた本
 1. tsuda_ahr - 全角チルダ問題
-1. kwgch - [ひどいサービスのつくりかた](http://www.slideshare.net/ducky19999/osch2014)
-56. [eiel](http://eiel.info/) - すごいHiroshimaの本のここがヒドい
+1. kwgch - ひどいサービスのつくりかた - [スライド](http://www.slideshare.net/ducky19999/osch2014)
+56. [eiel](http://eiel.info/) - すごいHiroshimaの本のここがヒドい - [スライド](https://speakerdeck.com/eiel/sugoihiroshimafalseben-falsekokogahidoi)
