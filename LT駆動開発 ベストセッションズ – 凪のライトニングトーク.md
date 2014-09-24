@@ -16,7 +16,7 @@
 56. [eiel](http://eiel.info/) - LT駆動開発とは(再) - [スライド](https://speakerdeck.com/eiel/ltqu-dong-kai-fa-zai) - [解説](http://blog.eiel.info/blog/2014/09/20/osc-2014/)
 1. [Nyoho](http://nyoho.jp) - 原典にあたったら英語も勉強できた話 〜 Git編 〜 - [スライド](http://www.slideshare.net/YukinoriKitadai/osc-2014-hiroshima-reading-original-git-and-english)
 3. [majosystems](http://github.com/majosystems) - Joke駆動LT - [スライド](http://www.slideshare.net/nisyu/joke-35596836)
-1. [k2works](https://github.com/k2works) - ソフトウェア開発で最も影響を受けた本
+1. [k2works](https://github.com/k2works) - ソフトウェア開発で最も影響を受けた本 - [スライド](http://www.slideshare.net/kakimomokuri/2014-39450085)
 1. [tsuda_ahr](https://twitter.com/tsuda_ahr) - 全角チルダ問題 - [スライド](http://www.slideshare.net/tsudaa/ss-36658329)
 1. [kwgch](https://github.com/kwgch) - ひどいサービスのつくりかた - [スライド](http://www.slideshare.net/ducky19999/osch2014)
 56. [eiel](http://eiel.info/) - すごいHiroshimaの本のここがヒドい - [スライド](https://speakerdeck.com/eiel/sugoihiroshimafalseben-falsekokogahidoi) - [解説](http://blog.eiel.info/blog/2014/09/21/great-h-book-osc-2014-and-wtm71/)
