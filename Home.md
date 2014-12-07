@@ -15,5 +15,6 @@
 * [[LT駆動開発 ベストセッションズ – 凪のライトニングトーク]] - 20140920 - [OSC 2014 HIROSHIMA](https://www.ospn.jp/osc2014-hiroshima/modules/eguide/event.php?eid=7)
 * [[LT駆動開発08]] - 20141004
 * [[すごい合同勉強会]] -20141101
+* [[LT駆動開発09]] - 20141207
 
 ![LT駆動開発 ロゴ](https://raw.githubusercontent.com/LTDD/Logo/master/logo_lt2.png)
