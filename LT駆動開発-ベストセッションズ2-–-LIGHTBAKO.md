@@ -11,5 +11,5 @@
 # セッション
 
 56. [eiel](http://eiel.info/) - 未定
-22. [mrtc0])(http://sh3ll.xyz/) - 未定
+22. [mrtc0](http://sh3ll.xyz/) - 未定
 
