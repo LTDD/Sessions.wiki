@@ -6,7 +6,6 @@
 
 今年もOSCでLT駆動しまっす。
 
-* [OSC 2014 HIROSHIMA - LT駆動開発](https://www.ospn.jp/osc2014-hiroshima/modules/eguide/event.php?eid=7)
 * 2015年9月19日(土) サテライトキャンパス広島
 
 # セッション
