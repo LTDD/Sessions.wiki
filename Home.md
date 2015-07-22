@@ -5,6 +5,7 @@
 * [Doorkeeper コミュニティページ](http://ltdd.doorkeeper.jp/)
 
 # イベント一覧
+* [[LT駆動開発 ベストセッションズ2 – LIGHTBAKO]] - 20150919 - [OSC 2015 HIROSHIMA](https://www.ospn.jp/osc2015-hiroshima/)
 * [[LT駆動開発16]] - 20150704
 * [[LT駆動開発15]] - 20150606
 * [[LT駆動開発14]] - 20150502
