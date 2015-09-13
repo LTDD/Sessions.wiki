@@ -11,6 +11,6 @@
 # セッション
 
 56. [eiel](http://eiel.info/) - これまでのLT駆動開発
-22. [mrtc0](http://sh3ll.xyz/) - 未定
+22. [mrtc0](http://sh3ll.xyz/) - Forensic(予定)
 56. [eiel](http://eiel.info/) - Docker.flatMap { _ => Docker }
 
