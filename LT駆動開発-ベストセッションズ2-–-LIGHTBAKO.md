@@ -13,4 +13,4 @@
 56. [eiel](http://eiel.info/) - これまでのLT駆動開発
 22. [mrtc0](http://sh3ll.xyz/) - Forensic(予定)
 56. [eiel](http://eiel.info/) - Docker.flatMap { _ => Docker }
-
+22. [moriC](http://moric.xyz/) - テーマ(仮)
