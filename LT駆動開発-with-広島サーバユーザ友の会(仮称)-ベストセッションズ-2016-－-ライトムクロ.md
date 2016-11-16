@@ -10,7 +10,7 @@
 
 # セッション
 
-11. [eiel](http://eiel.info/)
-22. [mrtc0](http://sh3ll.xyz/)
+11. eiel
 33. majosystems
 55. tkt
+66. bussaki
