@@ -13,5 +13,4 @@
 11. eiel
 33. majosystems
 55. tkt
-66. bussaki
-77. tsuda
+66. tsuda
