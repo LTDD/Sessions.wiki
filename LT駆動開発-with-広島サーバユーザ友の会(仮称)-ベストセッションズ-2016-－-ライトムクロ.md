@@ -16,3 +16,4 @@
 66. tsuda
 22. NeXTSTEP2OSX
 99. tkt 「広島サーバユーザ友の会(仮称)の紹介+α」(2分)
+00. [eiel](http://eiel.info/) - 型レベル数値リテラル - [スライド](https://speakerdeck.com/eiel/xing-reberushu-zhi-riteraru)
