@@ -2,9 +2,17 @@
 
 # LT 駆動開発
 
-* [Doorkeeper コミュニティページ](http://ltdd.doorkeeper.jp/)
+
+* [Connpassのグループページ](https://ltdd.connpass.com/)
+* [Doorkeeper コミュニティページ](http://ltdd.doorkeeper.jp/) - (現在使用していません)
 
 # イベント一覧
+
+## シーズン2
+
+* [[LT駆動開発27.05]] - 20250712
+
+## シーズン1
 
 * [[LT駆動開発34]] - 20170305 広島フロントエンド勉強会 Vol. 7
 * [[LT駆動開発33]] - 20170205 如法会3
